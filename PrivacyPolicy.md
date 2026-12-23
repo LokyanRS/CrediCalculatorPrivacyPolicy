@@ -27,4 +27,4 @@ The App is not intended for children under the age of 13. We do not knowingly co
 The developer reserves the right to update this Privacy Policy from time to time. The latest version will always be available via the link on the App's Google Play store listing.
 
 ## 6. Contact Information
-If you have any questions regarding this Privacy Policy or the App, please contact the developer via email at: **[your_email@example.com]**.
+If you have any questions regarding this Privacy Policy or the App, please contact the developer via email at: **lokyanrs@gmail.com**.
